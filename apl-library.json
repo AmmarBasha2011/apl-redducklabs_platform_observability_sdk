@@ -1,20 +1,20 @@
 {
-  "name": "redducklabs_platform_observability_sdk",
-  "package": "redducklabs-platform-observability-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة redducklabs_platform_observability_sdk — مكتبة platform_observability للغة APL للغة APL",
-  "description": "مكتبة platform_observability للغة APL. كلمات عربية للغة APL تلف حزمة platform_observability.",
-  "entry": "redducklabs_platform_observability_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "redducklabs-platform-observability-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "redducklabs_platform_observability_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-redducklabs_platform_observability_sdk"
+ "name": "redducklabs_platform_observability_sdk",
+ "package": "redducklabs-platform-observability-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة redducklabs_platform_observability_sdk للغة APL",
+ "description": "مكتبة platform_observability للغة APL. كلمات عربية للغة APL تلف حزمة platform_observability.",
+ "entry": "redducklabs_platform_observability_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "redducklabs-platform-observability-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "redducklabs_platform_observability_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-redducklabs_platform_observability_sdk"
 }
