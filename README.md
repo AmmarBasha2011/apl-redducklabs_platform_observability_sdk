@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة redducklabs_platform_observability_sdk للغة APL
 
 مكتبة platform_observability للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `platform_observability`.
